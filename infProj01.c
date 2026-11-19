@@ -79,7 +79,7 @@ int main(void){
                 print_state(pc, cmd, operand);
                 cpu_state[0] += 2;
                 break;
-            case 2: // MUL (Умножение)
+            case 2: // MULT (Умножение)
                 if (operand < 0 || operand >= MEM_SIZE){
                     cpu_state[5] = 2;
                     printf("pc=%d: команда 2, operand=%d, ОШИБКА: выход за границы\n", pc, operand);
